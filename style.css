@@ -283,6 +283,104 @@ em {
 }
 
 
+
+
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.stars span {
+    position: absolute;
+    top: -20px;
+    color: #fff;
+    font-size: 12px;
+    opacity: 0;
+    text-shadow: 0 0 8px currentColor;
+    animation: falling-star linear infinite;
+}
+
+.stars span:nth-child(1) {
+    left: 10%;
+    animation-duration: 7s;
+    animation-delay: 0s;
+    color: #ff9ecf;
+}
+
+.stars span:nth-child(2) {
+    left: 25%;
+    animation-duration: 10s;
+    animation-delay: 3s;
+    color: #9ecbff;
+}
+
+.stars span:nth-child(3) {
+    left: 40%;
+    animation-duration: 8s;
+    animation-delay: 5s;
+    color: #ffe69c;
+}
+
+.stars span:nth-child(4) {
+    left: 55%;
+    animation-duration: 12s;
+    animation-delay: 1s;
+    color: #c5a3ff;
+}
+
+.stars span:nth-child(5) {
+    left: 68%;
+    animation-duration: 9s;
+    animation-delay: 6s;
+    color: #a8f0d0;
+}
+
+.stars span:nth-child(6) {
+    left: 78%;
+    animation-duration: 11s;
+    animation-delay: 2s;
+    color: #ffe69c;
+}
+
+.stars span:nth-child(7) {
+    left: 88%;
+    animation-duration: 7s;
+    animation-delay: 4s;
+    color: #ff9ecf;
+}
+
+.stars span:nth-child(8) {
+    left: 95%;
+    animation-duration: 13s;
+    animation-delay: 8s;
+    color: #c5a3ff;
+}
+
+@keyframes falling-star {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: .8;
+    }
+
+    90% {
+        opacity: .8;
+    }
+
+    100% {
+        transform: translateY(100vh) rotate(180deg);
+        opacity: 0;
+    }
+}
+
+
 /* Небольшая адаптация для телефона */
 @media (max-width: 768px) {
     .page {
